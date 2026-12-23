@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HyPath-KG · 知识图谱多跳推理控制台</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="bg-rules" aria-hidden="true"></div>
+  <div class="watermark" aria-hidden="true">析</div>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true"><span>H</span><i></i><span>P</span></div>
+      <div class="brand-text">
+        <div class="brand-name">HyPath<span>·</span>KG</div>
+        <div class="brand-sub">知识图谱多跳推理 · 混合启发式搜索 × 大模型语义引导</div>
+      </div>
+    </div>
+    <div class="top-chips" id="topChips" aria-label="系统状态"></div>
+  </header>
+
+  <main class="layout">
+    <!-- 01 提问 -->
+    <aside class="panel panel-left">
+      <div class="sec-head">
+        <span class="sec-no">01</span>
+        <h2>提问</h2>
+        <span class="sec-en">QUERY</span>
+      </div>
+      <p class="lede">选一个测试集问句，或用 <code>[实体]</code> 标注主题实体自由输入。系统会在 MetaQA 的 134,741 条三元组中检索证据并给出可复核的路径。</p>
+
+      <div class="field-label">示例问题 <span class="field-hint">点击即运行</span></div>
+      <div class="example-list" id="exampleList"></div>
+
+      <label class="field-label" for="questionInput">问题文本</label>
+      <textarea id="questionInput" rows="3" spellcheck="false" placeholder="例如：who directed [United 93]"></textarea>
+
+      <div class="mode-row">
+        <span class="field-label">推理模式</span>
+        <div class="segmented" id="modeSeg" role="tablist" aria-label="推理模式">
+          <button data-mode="full" class="active" role="tab" aria-selected="true">完整系统</button>
+          <button data-mode="no_evidence" role="tab" aria-selected="false">关闭证据</button>
+          <button data-mode="hybrid" role="tab" aria-selected="false">仅混合搜索</button>
+        </div>
+      </div>
+
+      <button id="runBtn" class="run-btn" type="button">
+        <span class="run-label">开始推理</span>
+        <span class="run-key">⌘ / Ctrl + ↵</span>
+      </button>
+      <div class="left-foot">
+        <span class="pulse" id="llmPulse"></span>
+        <span id="llmStatus">正在连接推理服务…</span>
+      </div>
+    </aside>
+
+    <!-- 02 推理路径 -->
+    <section class="panel panel-center" id="centerPanel">
+      <div class="sec-head">
+        <span class="sec-no">02</span>
+        <h2>推理路径</h2>
+        <span class="sec-en">REASONING PATH</span>
+        <div class="verdict" id="verdict">待运行</div>
+      </div>
+
+      <div class="question-echo" id="questionEcho">
+        选择左侧示例，或输入一个带 <code>[实体]</code> 的问题，开始一次可复核的多跳推理。
+      </div>
+
+      <div class="path-zone" id="pathZone">
+        <div class="empty-state">
+          <svg viewBox="0 0 560 150" class="empty-graph" aria-hidden="true">
+            <line x1="80" y1="78" x2="220" y2="42" />
+            <line x1="220" y1="42" x2="360" y2="96" />
+            <line x1="360" y1="96" x2="492" y2="52" />
+            <line x1="220" y1="42" x2="268" y2="126" stroke-dasharray="4 6" />
+            <circle cx="80" cy="78" r="10" />
+            <circle cx="220" cy="42" r="10" />
+            <circle cx="360" cy="96" r="10" />
+            <circle cx="492" cy="52" r="10" />
+            <circle cx="268" cy="126" r="6" class="ghost" />
+          </svg>
+          <p>路径尚未展开</p>
+          <span>关系先验 · A*/MCTS · 遗传进化 · 证据比对 · 置信校准</span>
+        </div>
+      </div>
+
+      <div class="answer-zone" id="answerZone"></div>
+      <div class="evidence-row" id="evidenceRow"></div>
+    </section>
+
+    <!-- 03 候选与校准 -->
+    <aside class="panel panel-right">
+      <div class="sec-head">
+        <span class="sec-no">03</span>
+        <h2>候选与校准</h2>
+        <span class="sec-en">CANDIDATES</span>
+      </div>
+      <div class="cand-list" id="candList">
+        <div class="placeholder-block">运行后显示排序后的候选关系骨架，点击可切换到对应路径。</div>
+      </div>
+      <div class="calib" id="calib">
+        <div class="placeholder-block">置信度校准将在推理完成后显示。</div>
+      </div>
+      <div class="prior-box" id="priorBox">
+        <div class="placeholder-block">大模型逐步关系先验将在推理完成后显示。</div>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="footer">
+    <span>HyPath-KG · 2026 秋《人工智能》课程论文系统实现</span>
+    <span class="mono">MetaQA · Qwen2.5-Instruct · bge-small · FastAPI</span>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.DS_Store
+Thumbs.db
+models/
+_work/
+paper/~$*
+*.log
+server_dev.log
+video/raw/
+video/audio/
+video/audio_wav/
+video/check/
+video/demo_audio.wav

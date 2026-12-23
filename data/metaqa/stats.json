@@ -1,0 +1,145 @@
+{
+  "test_1hop": {
+    "questions": 9947,
+    "unique_templates": 157,
+    "unique_gold_paths": 13,
+    "multi_answer_pct": 32.8,
+    "avg_answers": 1.93,
+    "top_paths": [
+      [
+        "release_year",
+        1409
+      ],
+      [
+        "directed_by",
+        1351
+      ],
+      [
+        "starred_actors",
+        1185
+      ],
+      [
+        "written_by",
+        1092
+      ],
+      [
+        "has_genre",
+        1046
+      ],
+      [
+        "written_by_reverse",
+        913
+      ],
+      [
+        "starred_actors_reverse",
+        877
+      ],
+      [
+        "has_tags",
+        798
+      ]
+    ]
+  },
+  "test_2hop": {
+    "questions": 14872,
+    "unique_templates": 210,
+    "unique_gold_paths": 21,
+    "multi_answer_pct": 60.2,
+    "avg_answers": 6.21,
+    "top_paths": [
+      [
+        "starred_actors|starred_actors_reverse",
+        1175
+      ],
+      [
+        "directed_by|directed_by_reverse",
+        1162
+      ],
+      [
+        "written_by_reverse|release_year",
+        1027
+      ],
+      [
+        "starred_actors_reverse|release_year",
+        991
+      ],
+      [
+        "starred_actors_reverse|starred_actors",
+        959
+      ],
+      [
+        "starred_actors_reverse|directed_by",
+        948
+      ],
+      [
+        "written_by_reverse|has_genre",
+        918
+      ],
+      [
+        "written_by|written_by_reverse",
+        849
+      ]
+    ]
+  },
+  "test_3hop": {
+    "questions": 13974,
+    "unique_templates": 150,
+    "unique_gold_paths": 15,
+    "multi_answer_pct": 84.2,
+    "avg_answers": 13.39,
+    "top_paths": [
+      [
+        "starred_actors|starred_actors_reverse|directed_by",
+        1145
+      ],
+      [
+        "directed_by|directed_by_reverse|written_by",
+        1128
+      ],
+      [
+        "starred_actors|starred_actors_reverse|has_genre",
+        1126
+      ],
+      [
+        "starred_actors|starred_actors_reverse|release_year",
+        1103
+      ],
+      [
+        "directed_by|directed_by_reverse|release_year",
+        1073
+      ],
+      [
+        "directed_by|directed_by_reverse|starred_actors",
+        1046
+      ],
+      [
+        "starred_actors|starred_actors_reverse|written_by",
+        1040
+      ],
+      [
+        "directed_by|directed_by_reverse|has_genre",
+        1026
+      ]
+    ]
+  },
+  "calib": 900,
+  "unanswerable": {
+    "1": {
+      "masked": 300,
+      "type_mismatch": 300
+    },
+    "2": {
+      "masked": 300,
+      "type_mismatch": 300
+    },
+    "3": {
+      "masked": 300,
+      "type_mismatch": 300
+    }
+  },
+  "kb": {
+    "triples": 134741,
+    "entities": 43234,
+    "base_relations": 9
+  }
+}

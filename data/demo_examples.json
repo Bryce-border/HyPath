@@ -1,0 +1,159 @@
+[
+  {
+    "id": "hop1_000012",
+    "hop": 1,
+    "question": "who was the director of United 93",
+    "template": "who was the director of <E>",
+    "topic": "United 93",
+    "answers": [
+      "Paul Greengrass"
+    ],
+    "gold_path": [
+      "directed_by"
+    ],
+    "display_question": "who was the director of [United 93]",
+    "category": "1-hop",
+    "label": "导演查询",
+    "is_unanswerable": false
+  },
+  {
+    "id": "hop3_000000",
+    "hop": 3,
+    "question": "the films that share directors with the film Catch Me If You Can were in which languages",
+    "template": "the films that share directors with the film <E> were in which languages",
+    "topic": "Catch Me If You Can",
+    "answers": [
+      "German",
+      "Polish",
+      "Mende",
+      "Japanese"
+    ],
+    "gold_path": [
+      "directed_by",
+      "directed_by_reverse",
+      "in_language"
+    ],
+    "display_question": "the films that share directors with the film [Catch Me If You Can] were in which languages",
+    "category": "3-hop",
+    "label": "三跳语言",
+    "is_unanswerable": false
+  },
+  {
+    "id": "unansbase3_004422",
+    "hop": 3,
+    "question": "the movies written by the screenwriter of BURN-E were directed by who",
+    "template": "the movies written by the screenwriter of <E> were directed by who",
+    "topic": "BURN-E",
+    "answers": [],
+    "gold_path": [
+      "written_by",
+      "written_by_reverse",
+      "directed_by"
+    ],
+    "unanswerable_type": "masked_evidence",
+    "base_id": "unansbase3_004422",
+    "blocked": [
+      [
+        "BURN-E",
+        "written_by"
+      ]
+    ],
+    "display_question": "the movies written by the screenwriter of [BURN-E] were directed by who",
+    "category": "不可答 · 证据缺失",
+    "label": "证据缺失",
+    "is_unanswerable": true
+  },
+  {
+    "id": "unans_type2_0000",
+    "hop": 2,
+    "question": "who acted together with Mende",
+    "template": "who acted together with <E>",
+    "topic": "Mende",
+    "answers": [],
+    "gold_path": [
+      "starred_actors_reverse",
+      "starred_actors"
+    ],
+    "original_topic": "Dwier Brown",
+    "unanswerable_type": "type_mismatch",
+    "base_id": "unansbase2_0300",
+    "display_question": "who acted together with [Mende]",
+    "category": "不可答 · 类型冲突",
+    "label": "类型冲突",
+    "is_unanswerable": true
+  },
+  {
+    "id": "hop2_000443",
+    "hop": 2,
+    "question": "the director of Beginners also directed which movies",
+    "template": "the director of <E> also directed which movies",
+    "topic": "Beginners",
+    "answers": [
+      "Thumbsucker"
+    ],
+    "gold_path": [
+      "directed_by",
+      "directed_by_reverse"
+    ],
+    "display_question": "the director of [Beginners] also directed which movies",
+    "category": "2-hop",
+    "label": "同导演作品",
+    "is_unanswerable": false
+  },
+  {
+    "id": "hop1_000013",
+    "hop": 1,
+    "question": "what kind of film is Affliction",
+    "template": "what kind of film is <E>",
+    "topic": "Affliction",
+    "answers": [
+      "Drama"
+    ],
+    "gold_path": [
+      "has_genre"
+    ],
+    "display_question": "what kind of film is [Affliction]",
+    "category": "1-hop",
+    "label": "类型判断",
+    "is_unanswerable": false
+  },
+  {
+    "id": "hop2_000003",
+    "hop": 2,
+    "question": "when did the movies acted by Marcel Camus release",
+    "template": "when did the movies acted by <E> release",
+    "topic": "Marcel Camus",
+    "answers": [
+      "1959"
+    ],
+    "gold_path": [
+      "starred_actors_reverse",
+      "release_year"
+    ],
+    "display_question": "when did the movies acted by [Marcel Camus] release",
+    "category": "2-hop",
+    "label": "演员作品年份",
+    "is_unanswerable": false
+  },
+  {
+    "id": "hop3_000051",
+    "hop": 3,
+    "question": "what are the languages spoken in the movies whose directors also directed Pulp Fiction",
+    "template": "what are the languages spoken in the movies whose directors also directed <E>",
+    "topic": "Pulp Fiction",
+    "answers": [
+      "German",
+      "French",
+      "English"
+    ],
+    "gold_path": [
+      "directed_by",
+      "directed_by_reverse",
+      "in_language"
+    ],
+    "display_question": "what are the languages spoken in the movies whose directors also directed [Pulp Fiction]",
+    "category": "3-hop",
+    "label": "同导演作品语言",
+    "is_unanswerable": false
+  }
+]

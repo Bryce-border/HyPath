@@ -1,0 +1,27 @@
+{
+  "n_answerable": 900,
+  "n_masked": 900,
+  "answerable_coverage": 0.9489,
+  "threshold": 0.6,
+  "balanced_acc_at_threshold": 0.9589,
+  "ece_before": 0.1478,
+  "ece_after": 0.0342,
+  "brier_before": 0.1442,
+  "brier_after": 0.0373,
+  "coef": {
+    "top_score": 2.4928,
+    "score_margin": 0.2402,
+    "top_base_score": 2.4972,
+    "ev_sim": 0.3386,
+    "ev_contrast": 1.1034,
+    "hop": -3.6312,
+    "log_answers": -0.1159,
+    "step_entropy": 1.679,
+    "hop_entropy": 0.9918,
+    "log_candidates": -0.1144,
+    "score_std": -0.364,
+    "top_step_prob": -0.243,
+    "type_match": -1.0198
+  },
+  "intercept": -0.8371
+}

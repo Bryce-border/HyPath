@@ -1,0 +1,24 @@
+# Core runtime
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.4
+scipy>=1.13
+matplotlib>=3.8
+# LLM / embedding inference (CPU is sufficient)
+torch>=2.5
+transformers>=4.46
+accelerate>=1.0
+safetensors>=0.4
+sentencepiece>=0.2
+huggingface_hub>=0.30
+# Web demo
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.0
+# Paper / PDF / tests
+python-docx>=1.1
+pymupdf>=1.24
+pytest>=7.4
+playwright>=1.50
+imageio-ffmpeg>=0.5
+edge-tts>=6.1

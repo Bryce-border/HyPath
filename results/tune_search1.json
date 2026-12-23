@@ -1,0 +1,110 @@
+[
+  {
+    "config": "lp0.4_wt0.9_ty1.5",
+    "coverage": 0.9333333333333333
+  },
+  {
+    "config": "lp0.4_wt1.2_ty1.5",
+    "coverage": 0.9333333333333333
+  },
+  {
+    "config": "lp0.08_wt0.9_ty1.5",
+    "coverage": 0.9266666666666666
+  },
+  {
+    "config": "lp0.08_wt1.2_ty1.5",
+    "coverage": 0.9266666666666666
+  },
+  {
+    "config": "lp0.22_wt0.9_ty1.5",
+    "coverage": 0.9266666666666666
+  },
+  {
+    "config": "lp0.22_wt1.2_ty1.5",
+    "coverage": 0.9266666666666666
+  },
+  {
+    "config": "lp0.08_wt0.9_ty2.5",
+    "coverage": 0.92
+  },
+  {
+    "config": "lp0.08_wt1.2_ty2.5",
+    "coverage": 0.92
+  },
+  {
+    "config": "lp0.22_wt0.9_ty2.5",
+    "coverage": 0.92
+  },
+  {
+    "config": "lp0.22_wt1.2_ty2.5",
+    "coverage": 0.92
+  },
+  {
+    "config": "lp0.4_wt0.9_ty2.0",
+    "coverage": 0.92
+  },
+  {
+    "config": "lp0.4_wt0.9_ty2.5",
+    "coverage": 0.92
+  },
+  {
+    "config": "lp0.4_wt1.2_ty2.0",
+    "coverage": 0.92
+  },
+  {
+    "config": "lp0.4_wt1.2_ty2.5",
+    "coverage": 0.92
+  },
+  {
+    "config": "lp0.08_wt0.9_ty2.0",
+    "coverage": 0.9133333333333333
+  },
+  {
+    "config": "lp0.08_wt1.2_ty2.0",
+    "coverage": 0.9133333333333333
+  },
+  {
+    "config": "lp0.22_wt0.9_ty2.0",
+    "coverage": 0.9133333333333333
+  },
+  {
+    "config": "lp0.22_wt1.2_ty2.0",
+    "coverage": 0.9133333333333333
+  },
+  {
+    "config": "lp0.4_wt0.6_ty1.5",
+    "coverage": 0.9133333333333333
+  },
+  {
+    "config": "lp0.08_wt0.6_ty1.5",
+    "coverage": 0.9066666666666666
+  },
+  {
+    "config": "lp0.22_wt0.6_ty1.5",
+    "coverage": 0.9066666666666666
+  },
+  {
+    "config": "lp0.08_wt0.6_ty2.5",
+    "coverage": 0.9
+  },
+  {
+    "config": "lp0.22_wt0.6_ty2.5",
+    "coverage": 0.9
+  },
+  {
+    "config": "lp0.4_wt0.6_ty2.0",
+    "coverage": 0.9
+  },
+  {
+    "config": "lp0.4_wt0.6_ty2.5",
+    "coverage": 0.9
+  },
+  {
+    "config": "lp0.08_wt0.6_ty2.0",
+    "coverage": 0.8933333333333333
+  },
+  {
+    "config": "lp0.22_wt0.6_ty2.0",
+    "coverage": 0.8933333333333333
+  }
+]
